@@ -1,5 +1,21 @@
 # Library of Morenita
 
+**Retired, December 2026.** This site was a prototype and is no longer live.
+Everything on it now redirects to the Library on the Morenita Technology
+site: https://libraryofmorenita-hub.github.io/muses-of-morenita/#/library
+
+Two reasons it came down. The homepage presented a demo user profile and
+three magazine issues that were never written, which is a credibility
+problem on a public page. And its own Supabase backend was paused in
+September 2026 to free a free-tier slot, so every page that loads data
+hangs instead of failing.
+
+The redirect lives in `_redirects` and is a 302, so the decision is
+reversible. The files below are kept for reference and for anything worth
+salvaging into the new Library.
+
+---
+
 A digital archive, curriculum curator, and study space for artists, thinkers, and makers rooted in culture.
 
 ## Pages
