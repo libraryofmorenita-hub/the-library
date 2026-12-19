@@ -1,24 +1,45 @@
 # Library of Morenita
 
-**Retired, December 2026.** This site was a prototype and is no longer live.
-Everything on it now redirects to the Library on the Morenita Technology
-site: https://libraryofmorenita-hub.github.io/muses-of-morenita/#/library
+**Folded into Morenita Technology, December 2026.** The Library is no longer a
+separate site. It lives on the Morenita Technology site:
+https://libraryofmorenita-hub.github.io/muses-of-morenita/#/library
 
-Two reasons it came down. The homepage presented a demo user profile and
-three magazine issues that were never written, which is a credibility
-problem on a public page. And its own Supabase backend was paused in
-September 2026 to free a free-tier slot, so every page that loads data
-hangs instead of failing.
+This repo now holds a redirect page at the root and the old prototype under
+`archive/`, kept for anything worth salvaging.
 
-The redirect lives in `_redirects` and is a 302, so the decision is
-reversible. The files below are kept for reference and for anything worth
-salvaging into the new Library.
+## Why it came down
+
+The prototype's homepage presented a demo user profile and three magazine
+issues that were never written, two of them marked published, which is a
+credibility problem on a public page. Its Supabase backend was paused in
+September 2026 to free a free-tier slot, so every page that loaded data hung
+on its spinner.
+
+## The Netlify site is separate
+
+`library-of-morenita.netlify.app` is a Netlify deployment that appears to be
+disconnected from this repo, so nothing committed here takes it down. That
+has to be done in Netlify: delete the site, or unlink the subdomain.
+
+## Where the Library lives now
+
+- Essays and thought questions: the Library section of the Morenita Technology
+  site, at `#/library`.
+- Drafting, sources and reading: the Library of Morenita project page in
+  Morenita Internal, which holds the writing desk and the reading room.
+
+The rule that keeps the Library distinct from the Studio: a project story is
+about a thing being built and belongs to its project. An essay is about a
+question and belongs here. If someone who never heard of Morenita could read
+it and get something out of it, it is an essay.
 
 ---
 
+## The old prototype, for reference
+
 A digital archive, curriculum curator, and study space for artists, thinkers, and makers rooted in culture.
 
-## Pages
+## Pages (now under `archive/`)
 
 | File | Description |
 |------|-------------|
