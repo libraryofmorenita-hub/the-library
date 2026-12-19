@@ -1,0 +1,14 @@
+# Library of Morenita — retired, December 2026.
+#
+# This site was a prototype. Its homepage carried a demo user profile and
+# three magazines that were never written, and its Supabase backend was
+# paused in September 2026, so every dynamic page hangs. The Library now
+# lives on the Morenita Technology site.
+#
+# 302 is deliberate. It is a temporary redirect, so browsers do not cache
+# it forever and the decision stays reversible. To make the retirement
+# permanent, change 302 to 301 and add ! after it (301!), then redeploy.
+# The trailing ! on the rule below forces the redirect even though files
+# still exist at these paths, which is what makes the old pages unreachable.
+
+/*    https://libraryofmorenita-hub.github.io/muses-of-morenita/#/library    302!
